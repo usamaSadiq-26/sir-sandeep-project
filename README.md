@@ -1,0 +1,3 @@
+# Road Safety 2025 — learning prototype
+Extract the ZIP, open a terminal in the folder, run `pip install -r requirements.txt`, then `streamlit run app.py`.
+Original CSV included. Category labels for severity and area use conventional STATS19 codes; verify against the 2025 official dictionary before relying on them. Other categories retain codes. The dashboard is descriptive, not a measure of risk per journey. The assessment brief restricts generative AI; obtain lecturer permission before using this prototype in assessed work. Independently verify and explain results. The analytical decision log and report are not included.
